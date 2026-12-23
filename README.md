@@ -1,6 +1,6 @@
 # Resume
 
-Latest resume available [here](./files/resume.pdf)
+Latest resume available [here](./files/resume.pdf).
 
 # Honours Thesis
 ## Detection of Cryptographic Properties Through Binary Fuzzing
@@ -37,5 +37,5 @@ marks. We are able to perform diffusion testing with only 9.1% reduction in perf
 compared to binary fizzing without repeated inputs, and differential testing with only a
 8.1% reduction in execution speed compared to similar source code implementations.
 
-Full thesis available [here](./files/honours-thesis.pdf)
+Full thesis available [here](./files/honours-thesis.pdf).
 
