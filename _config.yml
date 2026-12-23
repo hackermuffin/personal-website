@@ -1,2 +1,4 @@
 title: Peter Oslington
 theme: jekyll-theme-slate
+github:
+  is_project_page: false
